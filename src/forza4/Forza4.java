@@ -32,14 +32,14 @@ public class Forza4 {
     /** Quante colonne ha la griglia. */
     public static final int COLONNE = 7;
 
-    // TODO: i campi
+    private Disco turno;
 
     /**
      * Una partita nuova.
      * ensures: tutte le caselle sono vuote, tocca a ROSSO.
      */
     public Forza4() {
-        // TODO
+        turno = Disco.ROSSO;
     }
 
     /**
@@ -47,7 +47,7 @@ public class Forza4 {
      * ensures: ROSSO o GIALLO; a partita finita null, perché non deve giocare nessuno.
      */
     public Disco getTurno() {
-        return null; // TODO
+        return turno;
     }
 
     /**
